@@ -1,11 +1,12 @@
-let num = [2, 4, 6, 8]
+let arr = [-5, -2, -9]
 
-let total = 0
+let is_sorted = true
 
-for (let i = 0; i < num.length; i++) {
-    total += num[i]
-    
+for(let i = 0 ; i < arr.length - 1 ; i++){
+    if (arr[i+1] < arr[i]){
+        is_sorted = false
+
+    }
+
 }
-let avg = total /num.length
-
-console.log(avg)
+console.log(is_sorted)
